@@ -25,3 +25,11 @@
 | M06 | No qualified reviewer available. Keep the pilot in internal draft. | Accept pilot scope and decide whether to seek a partner | Independent scientific review, rights review and any applicable institutional approvals precede external research. |
 
 The proposed next action after approval is one local M01 Library slice covering a single ICU device-associated research question. Demonstrate source navigation and legacy regressions to the founder before expanding the collection. [R001 blueprint](14_R001_ICU_BIOPROTECTION_BLUEPRINT.md)
+
+## M01 local vertical slice proposed for design freeze
+
+One isolated biomedical entry point opens six Library domains. Start with one ICU desk question subject to D10. Plan up to 15–25 concepts and 10–20 verifiable references, accepting smaller sets when relevance or rights are insufficient. No quota justifies inventing an entity or including an unverified source. A curator supplies stable entity IDs, version, domain, aliases, source ID, locator, applicable rights and attribution, review status, and research-only context.
+
+The reader searches titles and aliases deterministically (exact match, then prefix, then stable ID for ties), opens an entity detail and follows a versioned source citation. Empty results and unreviewed records have explicit states. A versioned fixture in the isolated domain must load offline from a clean checkout and produce identical ordering twice. Check duplicate IDs, missing attribution, missing review state, broken locators and legacy home URLs, login, entitlement and download contracts. The fixture must contain no patient data. No live connector, third-party inference or new hosted database is needed.
+
+Before including external abstracts, article text, guideline extracts, diagrams, ontology definitions, database annotations or derived mappings, record field-level permission, attribution, release and redistribution scope. Check even bibliographic metadata against provider terms. Begin with newly authored neutral examples and permitted citation pointers. Quarantine disputed items. Document 10 governs clearance. Dataset selection and loading belong to a later authorized milestone.

@@ -63,7 +63,7 @@ Atlas hiện giúp các đơn vị sản xuất chịu sự quản lý lập k�
 
 ## F. Quyết định cần nhà sáng lập
 
-D01 là quyết định duy nhất chặn M01. Có thể phê duyệt thiết kế tách miền, yêu cầu sửa hoặc tiếp tục định hướng hiện tại. Khuyến nghị phê duyệt thiết kế để thử nghiệm trong phạm vi nhỏ. Việc trì hoãn giữ dự án ở bước thiết kế. Với D02–D09, có thể lần lượt giữ các nghĩa vụ cũ, để trống vị trí chuyên gia, duy trì chi phí dịch vụ tăng thêm bằng 0, loại nguồn chưa rõ quyền, giới hạn mục đích nghiên cứu, dùng mô hình quan hệ, hoãn chọn cách thu tiền và biên tập thủ công. Sổ quyết định ghi người chịu trách nhiệm, lựa chọn, lý do và hệ quả của từng phương án. [Sổ quyết định D01–D09](19_DECISION_REGISTER.md)
+D01 chặn khởi động M01. D10 chọn CAUTI, CLABSI hoặc hoãn chọn trước khi biên tập dữ liệu chuyên biệt. Có thể phê duyệt thiết kế tách miền, yêu cầu sửa hoặc tiếp tục định hướng hiện tại. Khuyến nghị phê duyệt thiết kế để thử nghiệm trong phạm vi nhỏ. Việc trì hoãn giữ dự án ở bước thiết kế. Với D02–D09, có thể lần lượt giữ các nghĩa vụ cũ, để trống vị trí chuyên gia, duy trì chi phí dịch vụ tăng thêm bằng 0, loại nguồn chưa rõ quyền, giới hạn mục đích nghiên cứu, dùng mô hình quan hệ, hoãn chọn cách thu tiền và biên tập thủ công. Sổ quyết định ghi người chịu trách nhiệm, lựa chọn, lý do và hệ quả của từng phương án. [Sổ quyết định D01–D10](19_DECISION_REGISTER.md)
 
 ## G. Rủi ro và điều kiện bên ngoài
 
@@ -79,7 +79,7 @@ D01 là quyết định duy nhất chặn M01. Có thể phê duyệt thiết k�
 
 ## H. Chứng cứ Git và kiểm tra
 
-Nhánh tài liệu `docs/m00-biomedical-transformation-blueprint` xuất phát từ `e76bdf79865fcea4057ef1505cdcc046d5542a42`. Phạm vi thay đổi gồm đúng 21 tài liệu trong thư mục này. Bản ghi kiểm tra mô tả rõ kết quả của commit nền và kiểm tra dành riêng cho hồ sơ. [Nhật ký QA](20_M00_ACCEPTANCE_AND_QA_REPORT.md)
+Nhánh tài liệu `docs/m00-biomedical-transformation-blueprint` xuất phát từ `e76bdf79865fcea4057ef1505cdcc046d5542a42`. M00 tạo 21 tài liệu. M00.1 bổ sung một commit CI riêng để cố định Ubuntu 24.04 và hiệu chỉnh hồ sơ thiết kế. Bản ghi kiểm tra mô tả rõ kết quả của commit nền và kiểm tra dành riêng cho hồ sơ. [Nhật ký QA](20_M00_ACCEPTANCE_AND_QA_REPORT.md)
 
 ## I. Bước tiếp theo đề nghị
 
